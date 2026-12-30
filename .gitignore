@@ -1,0 +1,13 @@
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+*.log
+*.pyfoundry.json
