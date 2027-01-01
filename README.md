@@ -48,10 +48,6 @@ Use **Save** and **Open** to manage `.pyfoundry.json` files. They contain absolu
 - **Windowed application exits immediately** — rebuild in Console mode to inspect its runtime errors.
 - **Long paths or locked files** — choose a short local output path outside synchronized folders.
 
-## Development
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the automated tests and contribution workflow. The Windows integration suite builds temporary Onefile and Onedir applications and explicitly launches a generated test executable to verify its bundled resources.
-
 ## License
 
 PyFoundry source code is available under the [MIT License](LICENSE). The bundled Geist and Geist Mono typefaces are distributed under their respective SIL Open Font Licenses in [pyfoundry/fonts](pyfoundry/fonts). Third-party dependencies and packaged applications retain their own licenses.
